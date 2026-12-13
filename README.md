@@ -62,6 +62,7 @@ Wallpaper Engine 的界面是 CEF（Chromium）渲染的网页，皮肤样式位
 ## 注意事项
 
 - **Steam 更新或"验证文件完整性"会覆盖这些 CSS**，补丁失效，重新运行一次即可
+- 如果 Steam 装在 `C:\Program Files (x86)\Steam` 这类受保护目录，写入样式会失败：右键 `.bat` → **以管理员身份运行**
 - 双击 `.bat` 时如果 Windows SmartScreen 或杀软拦截，选"仍要运行"；脚本只读取和追加 CSS，可自行打开源码核对
 - 部分杀软可能对修改 Steam 目录敏感，如被拦截请手动放行
 - 该界面选择器随 Wallpaper Engine 版本可能变化（开发基于 2.8.x），若某次更新后失效，需要重新定位类名
