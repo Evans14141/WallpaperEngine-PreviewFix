@@ -1,0 +1,7 @@
+# Keep .bat as GBK + CRLF: cmd.exe does not accept LF line endings
+*.bat -text
+
+# Normalize script/doc line endings
+*.ps1 text eol=crlf
+*.md  text eol=lf
+*.png binary
